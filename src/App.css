@@ -1,0 +1,10 @@
+.page-section {
+  height: 100vh;              /* Full viewport height */
+  padding-top: 100px;         /* Offset for fixed navbar */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #ccc;
+}
